@@ -53,8 +53,9 @@ DELETE /api/tables/item HTTP1.1
 ## Table
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
-| List&lt; Item&gt; | items | 아이템 리스트 |
 | Long | id | Table_FK |
+| List&lt; Item&gt; | items | 아이템 리스트 |
+
 
 ## Item
 |타입 | 속성 이름 | 설명 |
