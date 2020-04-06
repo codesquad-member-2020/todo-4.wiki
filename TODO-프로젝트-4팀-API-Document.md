@@ -2,7 +2,7 @@
 | URL | 메소드 | 설명 |
 |--|--|--|
 | /api/tables | GET | 전체 테이블 반환 |
-| /api/tables | UPDATE | table 이름 수정 |
+| /api/tables | UPDATE | 테이블 이름 수정 |
 | /api/tables/oleTableName/oldIndex/newTableName/newIndex | POST | 아이템 위치 변경 |
 | /api/tables/item | POST | 새로운 아이템 생성 |
 | /api/tables/item | UPDATE | 아이템 내용 수정 |
@@ -45,10 +45,10 @@ DELETE /api/tables/item HTTP1.1
 ## BaseTodo
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
-| String | text | Table또는 Item이 가질 값 |
+| String | text | 테이블 또는 아이템이 가질 값 |
 | LocalDateTime | createdAt | 생성 시각 |
 | LocalDateTime | modifiedAt| 수정 시각 |
-| boolean | isDeleted | Table 또는 Iteml 의 상태값 |
+| boolean | isDeleted | 테이블 또는 아이템의 상태값 |
 
 ## Table
 |타입 | 속성 이름 | 설명 |
