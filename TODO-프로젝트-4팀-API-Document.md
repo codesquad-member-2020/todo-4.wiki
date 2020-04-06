@@ -1,7 +1,7 @@
 # TODO-4 API
 | URL | 메소드 | 설명 |
 |--|--|--|
-| /api/tables | GET | 전체 테이블 목록 반환 |
+| /api/tables | GET | 전체 테이블 반환 |
 | /api/tables | UPDATE | table 이름 수정 |
 | /api/tables/oleTableName/oldIndex/newTableName/newIndex | POST | 아이템 위치 변경 |
 | /api/tables/item | POST | 새로운 아이템 생성 |
