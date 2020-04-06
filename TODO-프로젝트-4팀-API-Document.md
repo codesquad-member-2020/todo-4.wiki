@@ -50,13 +50,13 @@ DELETE /api/tables/item HTTP1.1
 | LocalDateTime | modifiedAt| 수정 시각 |
 | boolean | isDeleted | 테이블 또는 아이템의 상태값 |
 
-## Table
+## Table(BaseTodo 상속)
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
 | Long | id | Table_FK |
 | List&lt; Item&gt; | items | 아이템 리스트 |
 
-## Item
+## Item(BaseTodo 상속)
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
 | Long | id | Table_FK |
