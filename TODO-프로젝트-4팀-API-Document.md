@@ -1,34 +1,38 @@
 # TODO-4 API
 | URL | 메소드 | 설명 |
 |--|--|--|
-| /api/tables | GET | 전체 테이블 반환 |
-| /api/tables | PUT | 테이블 이름 수정 |
-| /api/tables/oldTableName/oldIndex/newTableName/newIndex | POST | 아이템 위치 변경 |
-| /api/tables/items | POST | 새로운 아이템 생성 |
-| /api/tables/items | PUT | 아이템 내용 수정 |
-| /api/tables/items | DELETE | 아이템 삭제 |
+| /api/columns| GET | 전체 칼럼 반환 |
+| /api/columns/columnId | PUT | 칼럼 이름 수정 |
+| /api/columns/columnId/cards| POST | 새로운 카드 생성 |
+| /api/columns/columnId/cards/cardId | PUT | 카드 내용 수정 |
+| /api/columns/columnId/cards/cardId | DELETE | 카드삭제 |
+| /api/columns/columnId/cards/cardId/goalColumnId/index | PUT | 카드 위치 변경 |
+
+
 
 # MockupAPI
-GET /api/tables HTTP1.1
+
+GET /api/columns HTTP1.1(전체 칼럼 반환)
 ```java
 ```
 
-PUT /api/tables HTTP1.1
-```java
-```
-POST /api/tables/oleTableName/oldIndex/newTableName/newIndex HTTP1.1
+PUT /api/columns/columnId HTTP1.1(칼럼 이름 수정)
 ```java
 ```
 
-POST /api/tables/item HTTP1.1
+POST /api/columns/columnId/cards HTTP1.1(새로운 카드 생성)
 ```java
 ```
 
-PUT /api/tables/item HTTP1.1
+PUT /api/columns/columnId/cards/cardId HTTP1.1(카드 내용 수정)
 ```java
 ```
 
-DELETE /api/tables/item HTTP1.1
+DELETE /api/columns/columnId/cards/cardId HTTP1.1(카드삭제)
+```java
+```
+
+PUT /api/columns/columnId/cards/cardId/goalColumnId/index HTTP1.1(카드 위치 변경)
 ```java
 ```
 
@@ -40,23 +44,22 @@ DELETE /api/tables/item HTTP1.1
 | Long | id | User PK |
 | String | userId | User ID |
 | String | password | 패스워드 |
-| List&lt;Table&gt; | tables | 테이블 리스트 |
+| List&lt;Column&gt; | columns | 컬럼 리스트 |
 
-## BaseTodo
+## Column
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
-| String | text | 테이블 또는 아이템이 가질 값 |
+| Long | id | User FK |
+| Long | priviousId | 이전 컬럼 ID |
+| String | title| 컬럼 이름 |
 | LocalDateTime | createdAt | 생성 시각 |
 | LocalDateTime | modifiedAt| 수정 시각 |
+| List&lt;Card&gt; | cards |카드 리스트 |
 | boolean | isDeleted | 테이블 또는 아이템의 상태값 |
 
-## Table(BaseTodo 상속)
+## Card
 |타입 | 속성 이름 | 설명 |
 |--|--|--|
-| Long | id | Table_FK |
-| List&lt;Item&gt; | items | 아이템 리스트 |
-
-## Item(BaseTodo 상속)
-|타입 | 속성 이름 | 설명 |
-|--|--|--|
-| Long | id | Item_FK |
+| Long | id | Column_FK |
+| Long | previousId | 이전 카드 ID |
+| String | note | 카드 내용 |
