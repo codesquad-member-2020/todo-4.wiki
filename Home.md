@@ -8,4 +8,4 @@
 [스프레드시트](https://docs.google.com/spreadsheets/d/1sdcursi1kZliGGo12tf_mFIwTI4qfDLF3xW81ihI_X8/edit#gid=0)
 
 ## 스크럼 및 회고록
-[스프레드시트](https://docs.google.com/spreadsheets/d/1F70hXunq72oFedEM6eG2DhB5hT3wEPAmefFKxfvhMbY/edit?usp=sharing)
+[스프레드시트](https://docs.google.com/spreadsheets/d/1F70hXunq72oFedEM6eG2DhB5hT3wEPAmefFKxfvhMbY/edit?usp=sharing) (feat. anonymous D)
