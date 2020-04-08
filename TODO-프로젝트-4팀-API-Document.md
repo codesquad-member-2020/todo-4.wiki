@@ -1,40 +1,57 @@
 # TODO-4 API
-| URL | 메소드 | 설명 |
-|--|--|--|
-| /api/columns| GET | 전체 칼럼 반환 |
-| /api/columns/columnId | PUT | 칼럼 이름 수정 |
-| /api/columns/columnId/cards| POST | 새로운 카드 생성 |
-| /api/columns/columnId/cards/cardId | PUT | 카드 내용 수정 |
-| /api/columns/columnId/cards/cardId | DELETE | 카드삭제 |
-| /api/columns/columnId/cards/cardId/goalColumnId/index | PUT | 카드 위치 변경 |
-
-
+| URL | 메소드 | 설명 | 응답 코드 |
+|--|--|--|--|
+| /api/columns| GET | 전체 칼럼 반환 | 200 |
+| /api/columns/columnId | PUT | 칼럼 이름 수정 | 204 |
+| /api/columns/columnId/cards| POST | 새로운 카드 생성 | 201 |
+| /api/columns/columnId/cards/cardId | PUT | 카드 내용 수정 | 204 |
+| /api/columns/columnId/cards/cardId | DELETE | 카드삭제 | 204 |
+| /api/columns/columnId/cards/cardId/goalColumnId/index | PUT | 카드 위치 변경 | 204 |
 
 # MockupAPI
+- URL
+
+3.34.20.204:8080
 
 GET /api/columns HTTP1.1(전체 칼럼 반환)
-```java
+```bash
+{
+    "message": "전체 목록 생성",
+    "data": [
+        {
+            "id": 1,
+            "previousId": null,
+            "title": "column1",
+            "cards": [
+                {
+                    "id": 1,
+                    "previousId": null,
+                    "note": "content1"
+                },
+                {
+                    "id": 2,
+                    "previousId": 1,
+                    "note": "content1"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "previousId": 1,
+            "title": "column2",
+            "cards": [
+                {
+                    "id": 3,
+                    "previousId": 2,
+                    "note": "content1"
+                }
+            ]
+        }
+    ]
+}
 ```
 
-PUT /api/columns/columnId HTTP1.1(칼럼 이름 수정)
-```java
-```
-
-POST /api/columns/columnId/cards HTTP1.1(새로운 카드 생성)
-```java
-```
-
-PUT /api/columns/columnId/cards/cardId HTTP1.1(카드 내용 수정)
-```java
-```
-
-DELETE /api/columns/columnId/cards/cardId HTTP1.1(카드삭제)
-```java
-```
-
-PUT /api/columns/columnId/cards/cardId/goalColumnId/index HTTP1.1(카드 위치 변경)
-```java
-```
+다른 API들은 응답코드만 반환
 
 # Data Information
 
@@ -52,10 +69,7 @@ PUT /api/columns/columnId/cards/cardId/goalColumnId/index HTTP1.1(카드 위치 
 | Long | id | User FK |
 | Long | priviousId | 이전 컬럼 ID |
 | String | title| 컬럼 이름 |
-| LocalDateTime | createdAt | 생성 시각 |
-| LocalDateTime | modifiedAt| 수정 시각 |
 | List&lt;Card&gt; | cards |카드 리스트 |
-| boolean | isDeleted | 테이블 또는 아이템의 상태값 |
 
 ## Card
 |타입 | 속성 이름 | 설명 |
