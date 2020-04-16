@@ -19,14 +19,14 @@
 
 # MockupAPI 
 
-## GET /api/columns HTTP1.1(전체 칼럼과 히스토리 반환)
+## GET /api/columns (전체 칼럼과 히스토리 반환)
 
 ### RESPONSE
 ```java
 
 ```
 
-## POST /api/columns/{columnId}/cards HTTP1.1 (새로운 카드 생성)
+## POST /api/columns/{columnId}/cards (새로운 카드 생성)
 
 ### REQUEST
 ```java
@@ -38,7 +38,7 @@
 
 ```
 
-## PUT /api/columns/{columnId}/cards/{cardId} HTTP1.1 (카드 내용 수정)
+## PUT /api/columns/{columnId}/cards/{cardId} (카드 내용 수정)
 ### REQUEST
 ```java
 
@@ -49,7 +49,7 @@
 
 ```
 
-## PUT /api/columns/{columnId}/cards/{cardId}/move HTTP1.1 (카드 위치 변경)
+## PUT /api/columns/{columnId}/cards/{cardId}/move (카드 위치 변경)
 ### REQUEST
 ```java
 
@@ -60,7 +60,7 @@
 
 ```
 
-## DELETE /api/columns/{columnId}/cards/{cardId} HTTP1.1 (카드 삭제)
+## DELETE /api/columns/{columnId}/cards/{cardId} (카드 삭제)
 ### REQUEST
 ```java
 
@@ -71,7 +71,7 @@
 
 ```
 
-## GET /api/histories HTTP1.1 (전체 히스토리 반환)
+## GET /api/histories (전체 히스토리 반환)
 
 ### RESPONSE
 ```java
