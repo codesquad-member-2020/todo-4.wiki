@@ -11,8 +11,13 @@
 | /api/columns/{columnId}/cards/{cardId} | DELETE | 카드삭제 | 204 |
 | /api/histories| GET | 전체 히스토리 반환 | 200 |
 
-# MockupAPI
+## MockupAPI URL
 - URL
+
+## Data Information
+[Data Information](https://github.com/codesquad-member-2020/todo-4/wiki/Data-Information)
+
+# MockupAPI 
 
 ## GET /api/columns HTTP1.1(전체 칼럼과 히스토리 반환)
 
@@ -72,6 +77,3 @@
 ```java
 
 ```
-
-## Data Information
-[Data Information](https://github.com/codesquad-member-2020/todo-4/wiki/Data-Information)
