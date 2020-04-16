@@ -1,7 +1,7 @@
 ## GET /api/columns (전체 칼럼과 히스토리 반환)
 
 ### RESPONSE
-성공 응답코드 200
+- 성공 응답코드 200
 
 ```java
 
@@ -9,7 +9,7 @@
 
 ## POST /api/columns/{columnId}/cards (새로운 카드 생성)
 
-NULL 값일 경우 해당 항목 NULL 반환
+- NULL 값일 경우 해당 항목 NULL 반환
 
 ### REQUEST
 ```java
@@ -26,7 +26,7 @@ NULL 값일 경우 해당 항목 NULL 반환
 
 ### RESPONSE
 
-성공 응답코드 201
+- 성공 응답코드 201
 
 ```java
 {
@@ -37,7 +37,7 @@ NULL 값일 경우 해당 항목 NULL 반환
 
 ## PUT /api/columns/{columnId}/cards/{cardId} (카드 수정)
 
-NULL 값이면 수정 안함
+- NULL 값이면 수정 안함
 
 ### REQUEST
 ```java
