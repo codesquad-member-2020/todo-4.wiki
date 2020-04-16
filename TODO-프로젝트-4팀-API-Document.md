@@ -14,7 +14,8 @@
 ## MockupAPI URL
 - URL
 
+## Request & Response
+[API Request & Reponse](https://github.com/codesquad-member-2020/todo-4/wiki/API-Request-&-Response)
+
 ## Data Information
 [Data Information](https://github.com/codesquad-member-2020/todo-4/wiki/Data-Information)
-
-[API Request & Reponse](https://github.com/codesquad-member-2020/todo-4/wiki/API-Request-&-Response)
