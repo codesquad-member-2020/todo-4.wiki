@@ -14,13 +14,16 @@
 ### REQUEST
 ```java
 {
-	"card" : 
+	"card" :
 		{
-			"author" : "iOS",
-			"title" : "제목",
 			"note" : "테스트입니다",
+			"title" : "제목",
+			"author" : "iOS"
 		},
-	"history" : "히스토리 내용"
+	"history" :
+		{
+			"contents" : "히스토리 내용"
+		}
 }
 ```
 
@@ -50,7 +53,11 @@
 
 ### RESPONSE
 - 성공 응답코드 204
-- 상태값만 반환
+```java
+{
+	"logCreatedTime" : "2020-04-16T17:24:45.58"
+}
+```
 
 ## PUT /api/columns/{columnId}/cards/{cardId}/move (카드 위치 변경)
 
@@ -65,7 +72,11 @@
 
 ### RESPONSE
 - 성공 응답코드 204
-- 상태값만 반환
+```java
+{
+	"logCreatedTime" : "2020-04-16T17:24:45.58"
+}
+```
 
 ## DELETE /api/columns/{columnId}/cards/{cardId} (카드 삭제)
 ### REQUEST
@@ -78,7 +89,11 @@
 
 ### RESPONSE
 - 성공 응답코드 204
-- 상태값만 반환
+```java
+{
+	"logCreatedTime" : "2020-04-16T17:24:45.58"
+}
+```
 
 ## GET /api/histories (전체 히스토리 반환)
 
