@@ -1,6 +1,8 @@
 ## GET /api/columns (전체 칼럼과 히스토리 반환)
 
 ### RESPONSE
+성공 응답코드 200
+
 ```java
 
 ```
@@ -23,6 +25,9 @@ NULL 값일 경우 해당 항목 NULL 반환
 ```
 
 ### RESPONSE
+
+성공 응답코드 201
+
 ```java
 {
 	"id" : 1,
@@ -30,7 +35,7 @@ NULL 값일 경우 해당 항목 NULL 반환
 }
 ```
 
-## PUT /api/columns/{columnId}/cards/{cardId} (카드 내용 수정)
+## PUT /api/columns/{columnId}/cards/{cardId} (카드 수정)
 
 NULL 값이면 수정 안함
 
@@ -44,7 +49,8 @@ NULL 값이면 수정 안함
 ```
 
 ### RESPONSE
-상태값만 반환
+- 성공 응답코드 204
+- 상태값만 반환
 
 ## PUT /api/columns/{columnId}/cards/{cardId}/move (카드 위치 변경)
 
@@ -58,7 +64,8 @@ NULL 값이면 수정 안함
 ```
 
 ### RESPONSE
-상태값만 반환
+- 성공 응답코드 204
+- 상태값만 반환
 
 ## DELETE /api/columns/{columnId}/cards/{cardId} (카드 삭제)
 ### REQUEST
@@ -70,7 +77,8 @@ NULL 값이면 수정 안함
 ```
 
 ### RESPONSE
-상태값만 반환
+- 성공 응답코드 204
+- 상태값만 반환
 
 ## GET /api/histories (전체 히스토리 반환)
 
