@@ -1,57 +1,77 @@
 # TODO-4 API
 | URL | 메소드 | 설명 | 응답 코드 |
 |--|--|--|--|
-| /api/columns| GET | 전체 칼럼 반환 | 200 |
-| /api/columns/columnId | PUT | 칼럼 이름 수정 | 204 |
-| /api/columns/columnId/cards| POST | 새로운 카드 생성 | 201 |
-| /api/columns/columnId/cards/cardId | PUT | 카드 내용 수정 | 204 |
-| /api/columns/columnId/cards/cardId | DELETE | 카드삭제 | 204 |
-| /api/columns/columnId/cards/cardId/goalColumnId/index | PUT | 카드 위치 변경 | 204 |
+| /api/columns| GET | 전체 칼럼과 히스토리 반환 | 200 |
+| /api/columns| POST | 새로운 칼럼 생성 | 201 |
+| /api/columns/{columnsId} | PUT | 칼럼 이름 수정 | 204 |
+| /api/columns/{columnsId}| DELETE | 칼럼 삭제 | 204 |
+| /api/columns/{columnId}/cards| POST | 새로운 카드 생성 | 201 |
+| /api/columns/{columnId}/cards/{cardId} | PUT | 카드 수정 | 204 |
+| /api/columns/{columnId}/cards/{cardId}/move | PUT | 카드 위치 변경 | 204 |
+| /api/columns/{columnId}/cards/{cardId} | DELETE | 카드삭제 | 204 |
+| /api/histories| GET | 전체 히스토리 반환 | 200 |
 
 # MockupAPI
 - URL
 
-3.34.20.204:8080
+## GET /api/columns HTTP1.1(전체 칼럼과 히스토리 반환)
 
-GET /api/columns HTTP1.1(전체 칼럼 반환)
-```bash
-{
-    "message": "전체 목록 생성",
-    "data": [
-        {
-            "id": 1,
-            "previousId": null,
-            "title": "column1",
-            "cards": [
-                {
-                    "id": 1,
-                    "previousId": null,
-                    "note": "content1"
-                },
-                {
-                    "id": 2,
-                    "previousId": 1,
-                    "note": "content1"
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "previousId": 1,
-            "title": "column2",
-            "cards": [
-                {
-                    "id": 3,
-                    "previousId": 2,
-                    "note": "content1"
-                }
-            ]
-        }
-    ]
-}
+### RESPONSE
+```java
+
 ```
 
-다른 API들은 응답코드만 반환
+## POST /api/columns/{columnId}/cards HTTP1.1 (새로운 카드 생성)
+
+### REQUEST
+```java
+
+```
+
+### RESPONSE
+```java
+
+```
+
+## PUT /api/columns/{columnId}/cards/{cardId} HTTP1.1 (카드 내용 수정)
+### REQUEST
+```java
+
+```
+
+### RESPONSE
+```java
+
+```
+
+## PUT /api/columns/{columnId}/cards/{cardId}/move HTTP1.1 (카드 위치 변경)
+### REQUEST
+```java
+
+```
+
+### RESPONSE
+```java
+
+```
+
+## DELETE /api/columns/{columnId}/cards/{cardId} HTTP1.1 (카드 삭제)
+### REQUEST
+```java
+
+```
+
+### RESPONSE
+```java
+
+```
+
+## GET /api/histories HTTP1.1 (전체 히스토리 반환)
+
+### RESPONSE
+```java
+
+```
 
 # Data Information
 
