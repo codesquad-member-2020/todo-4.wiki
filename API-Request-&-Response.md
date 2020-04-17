@@ -4,7 +4,46 @@
 - 성공 응답코드 200
 
 ```java
-
+{
+    "columns": [
+        {
+            "id": 1,
+            "title": "TODO",
+            "cards": [
+                {
+                    "id": 1,
+                    "author": "iOS",
+                    "title": "제목1",
+                    "note": "2번 내용"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "DOING",
+            "cards": [
+                {
+                    "id": 4,
+                    "author": "iOS",
+                    "title": "제목4",
+                    "note": "4번 내용"
+                }
+            ]
+        }
+    ],
+    "history": [
+        {
+            "id": 1,
+            "contents": "히스토리 내용1",
+            "historyCreatedTime": "2020-04-17T11:06:45.883"
+        },
+        {
+            "id": 2,
+            "contents": "히스토리 내용2",
+            "historyCreatedTime": "2020-04-17T11:06:45.884"
+        }
+    ]
+}
 ```
 
 ## POST /api/columns/{columnId}/cards (새로운 카드 생성)
@@ -16,9 +55,10 @@
 {
 	"card" :
 		{
-			"note" : "테스트입니다",
+			"author" : "iOS",
 			"title" : "제목",
-			"author" : "iOS"
+			"note" : "테스트입니다"
+			
 		},
 	"history" :
 		{
@@ -38,16 +78,24 @@
 }
 ```
 
-## PUT /api/columns/{columnId}/cards/{cardId} (카드 수정)
+## PUT /api/columns/{columnId}/cards (카드 수정)
 
 - NULL 값이면 수정 안함
 
 ### REQUEST
 ```java
 {
-	"Id" : 1,
-	"title" : "제목",
-	"note" : "테스트입니다"
+	"card" :
+		{
+			"id" : 9,
+			"title" : "제목",
+			"note" : "변경"
+			
+		},
+	"history" :
+		{
+			"contents" : "히스토리 내용 변경"
+		}
 }
 ```
 
@@ -59,14 +107,21 @@
 }
 ```
 
-## PUT /api/columns/{columnId}/cards/{cardId}/move (카드 위치 변경)
+## PUT /api/columns/{columnId}/cards/move (카드 위치 변경)
 
 ### REQUEST
 ```java
 {
-	"id" : 1 (카드 Id)
-	"columnsIndex" : 3,
-	"afterMoveCardIndex" : 0
+	"location" : 
+		{
+			"cardId" :9,
+			"columnId" : 2,
+			"afterMoveCardIndex" : 0
+		},
+		"history" :
+		{
+			"contents" : "히스토리 내용 이동"
+		}
 }
 ```
 
@@ -78,13 +133,19 @@
 }
 ```
 
-## DELETE /api/columns/{columnId}/cards/{cardId} (카드 삭제)
+## DELETE /api/columns/{columnId}/cards (카드 삭제)
 ### REQUEST
 ```java
 {
-	"Id" : 1
+	"card" :
+		{
+			"id" : 9
+		},
+	"history" :
+		{
+			"contents" : "히스토리 내용 삭제"
+		}
 }
-
 ```
 
 ### RESPONSE
@@ -99,5 +160,16 @@
 
 ### RESPONSE
 ```java
-
+[
+    {
+        "id": 1,
+        "contents": "히스토리 내용1",
+        "historyCreatedTime": "2020-04-17T11:07:23.281"
+    },
+    {
+        "id": 2,
+        "contents": "히스토리 내용2",
+        "historyCreatedTime": "2020-04-17T11:07:23.282"
+    }
+]
 ```
