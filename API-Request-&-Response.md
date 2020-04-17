@@ -33,15 +33,19 @@
     ],
     "history": [
         {
-            "id": 1,
-            "contents": "히스토리 내용1",
-            "historyCreatedTime": "2020-04-17T11:06:45.883"
+            "id": 6,
+            "userAction": "added",
+            "contents": "히스토리 내용6",
+            "suffix": "to 다했어",
+            "historyCreatedTime": "2020-04-17T12:55:56.167"
         },
         {
-            "id": 2,
-            "contents": "히스토리 내용2",
-            "historyCreatedTime": "2020-04-17T11:06:45.884"
-        }
+            "id": 7,
+            "userAction": "added",
+            "contents": "카드 생성",
+            "suffix": "to 하는 중",
+            "historyCreatedTime": "2020-04-17T12:55:56.167"
+        },
     ]
 }
 ```
@@ -62,7 +66,9 @@
 		},
 	"history" :
 		{
-			"contents" : "히스토리 내용"
+            "userAction": "added",
+            "contents": "카드 생성",
+            "suffix": "to 하는 중"
 		}
 }
 ```
@@ -73,7 +79,7 @@
 
 ```java
 {
-	"id" : 1,
+	"id" : 11,
 	"logCreatedTime" : "2020-04-16T17:24:45.58"
 }
 ```
@@ -94,7 +100,9 @@
 		},
 	"history" :
 		{
-			"contents" : "히스토리 내용 변경"
+            "userAction": "updated",
+            "contents": "카드 변경",
+            "suffix": "to 하는 중"
 		}
 }
 ```
@@ -118,9 +126,11 @@
 			"columnId" : 2,
 			"afterMoveCardIndex" : 0
 		},
-		"history" :
+	"history" :
 		{
-			"contents" : "히스토리 내용 이동"
+            "userAction": "moved",
+            "contents": "카드 이동",
+            "suffix": "from 할 일 to 하는 중"
 		}
 }
 ```
@@ -143,7 +153,9 @@
 		},
 	"history" :
 		{
-			"contents" : "히스토리 내용 삭제"
+            "userAction": "deleted",
+            "contents": "카드 삭제",
+            "suffix": "to 하는 중"
 		}
 }
 ```
@@ -162,14 +174,18 @@
 ```java
 [
     {
-        "id": 1,
-        "contents": "히스토리 내용1",
-        "historyCreatedTime": "2020-04-17T11:07:23.281"
+        "id": 7,
+        "userAction": "added",
+        "contents": "카드 생성",
+        "suffix": "to 하는 중",
+        "historyCreatedTime": "2020-04-17T12:55:59.767"
     },
     {
-        "id": 2,
-        "contents": "히스토리 내용2",
-        "historyCreatedTime": "2020-04-17T11:07:23.282"
+        "id": 8,
+        "userAction": null,
+        "contents": "updated ${this.state.contents}",
+        "suffix": null,
+        "historyCreatedTime": "2020-04-17T12:55:59.768"
     }
 ]
 ```
