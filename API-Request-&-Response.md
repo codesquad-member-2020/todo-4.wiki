@@ -80,7 +80,7 @@
 ```java
 {
 	"id" : 11,
-	"logCreatedTime" : "2020-04-16T17:24:45.58"
+	"historyCreatedTime" : "2020-04-16T17:24:45.58"
 }
 ```
 
@@ -111,7 +111,7 @@
 - 성공 응답코드 200
 ```java
 {
-	"logCreatedTime" : "2020-04-16T17:24:45.58"
+	"historyCreatedTime" : "2020-04-16T17:24:45.58"
 }
 ```
 
@@ -139,7 +139,7 @@
 - 성공 응답코드 200
 ```java
 {
-	"logCreatedTime" : "2020-04-16T17:24:45.58"
+	"historyCreatedTime" : "2020-04-16T17:24:45.58"
 }
 ```
 
@@ -164,7 +164,7 @@
 - 성공 응답코드 200
 ```java
 {
-	"logCreatedTime" : "2020-04-16T17:24:45.58"
+	"historyCreatedTime" : "2020-04-16T17:24:45.58"
 }
 ```
 
